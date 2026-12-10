@@ -1,0 +1,18 @@
+{
+  "$schema": "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
+  "name": "com.transcribeaudioai/transcribe",
+  "title": "TranscribeAudio AI: A100 Speech-to-Text & 10ms SRT Subtitles",
+  "description": "NVIDIA A100 audio transcription, 10ms SRT/VTT timing validator, and Claude Markdown converter.",
+  "version": "1.0.0",
+  "websiteUrl": "https://transcribeaudioai.com",
+  "repository": {
+    "url": "https://github.com/aq1058632-blip/transcribeaudioai",
+    "source": "github"
+  },
+  "remotes": [
+    {
+      "type": "streamable-http",
+      "url": "https://transcribeaudioai.com/api/mcp"
+    }
+  ]
+}
